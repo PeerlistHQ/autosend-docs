@@ -35,7 +35,9 @@ Choose one of two options.
 
 With webhooks, Managed Better Auth sends each email as an event to your [webhook](https://neon.com/docs/auth/guides/webhooks) instead of sending the email itself. A `send.otp` event has an `otp_type` and a `send.magic_link` event has a `link_type`, each `sign-in`, `email-verification`, or `forget-password`, so you can map each one to its own AutoSend template. You can reuse the templates from the [Better Auth guide](/guides/better-auth#create-email-templates).
 
-{/* Link the example repo here once it's published: https://github.com/autosendhq/autosend-neon-managed-better-auth-example */}
+<Card title='Send Managed Better Auth emails with AutoSend templates' icon='github' href='https://github.com/autosendhq/autosend-neon-managed-better-auth-example'>
+	Clone a Next.js example app that verifies each webhook and sends each `send.otp` and `send.magic_link` email with its own AutoSend template.
+</Card>
 
 <Note>
 	While a webhook subscribes to `send.otp` or `send.magic_link`, Neon sends those emails to the webhook instead of through SMTP.
@@ -48,7 +50,7 @@ Managed Better Auth sends a `user.created` [webhook](https://neon.com/docs/auth/
 1. Call <a href={APP_PATHS.upsertContactApiRef}>Upsert Contact</a> with the user's email and the Managed Better Auth user ID as `userId`.
 2. <a href={APP_PATHS.sendEventApi}>Send</a> a `signup_completed` <a href={APP_PATHS.events}>event</a> that starts an onboarding <a href={APP_PATHS.automations}>automation</a>.
 
-{/* Link the example repo here once it's published. It handles user.created in the same webhook handler. */}
+To see both steps in code, check the [example app](https://github.com/autosendhq/autosend-neon-managed-better-auth-example). It handles `user.created` in the same webhook handler that sends your Managed Better Auth emails.
 
 ## Send Emails with Neon Functions
 
