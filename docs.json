@@ -30,8 +30,11 @@
 									"guides/auth0-custom-action",
 									"guides/better-auth",
 									"guides/convex",
-									"guides/neon",
-									"guides/neon-functions",
+									{
+										"group": "Neon",
+										"icon": "/icons/brand-neon.png",
+										"pages": ["guides/neon", "guides/neon-functions"]
+									},
 									"guides/QStash",
 									"guides/supabase-edge-functions"
 								]
