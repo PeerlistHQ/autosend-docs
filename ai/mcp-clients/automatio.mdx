@@ -1,0 +1,40 @@
+---
+title: 'Connect AutoSend MCP to Automatio'
+description: 'Set up AutoSend MCP server in Automatio.'
+sidebarTitle: 'Automatio'
+icon: '/images/ai-tools/automatio.png'
+---
+
+import { APP_PATHS } from '/snippets/appPaths.mdx';
+
+## Setup
+
+<Steps>
+  <Step titleSize="h3" title="Add the server">
+    In [Automatio](https://automatio.ai), open **Integrations > MCP** and click **Add by URL**.
+  </Step>
+  <Step titleSize="h3" title="Configure AutoSend">
+    Enter the following details:
+
+    - **Name:** `AutoSend`
+    - **URL:** `https://mcp.autosend.com/`
+    - **Sign-in:** Sign in with the provider (OAuth)
+
+    Click **Save and continue**.
+
+  </Step>
+  <Step titleSize="h3" title="Authorize">
+    Follow the OAuth prompt to log in to your AutoSend account.
+  </Step>
+</Steps>
+
+## Next Steps
+
+<CardGroup cols={2}>
+	<Card icon='/icons/mcp-server.svg' href={APP_PATHS.aiMcpServer} title='MCP Server Overview'>
+		See all available tools, guided workflows, and examples.
+	</Card>
+	<Card icon='/icons/skill.svg' href={APP_PATHS.aiSkills} title='AutoSend Skills'>
+		Install skill files for additional AI agent context.
+	</Card>
+</CardGroup>

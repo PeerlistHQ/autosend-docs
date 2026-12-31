@@ -335,7 +335,8 @@
 									"ai/mcp-clients/codex",
 									"ai/mcp-clients/antigravity",
 									"ai/mcp-clients/chatgpt",
-									"ai/mcp-clients/raycast"
+									"ai/mcp-clients/raycast",
+									"ai/mcp-clients/automatio"
 								]
 							}
 						]
